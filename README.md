@@ -2,6 +2,8 @@
 
 Reproducibility materials for the multi-dataset study: 800 original runs on OrganAMNIST and SIPaKMeD, and 300 extension runs on ISIC2019 and MURA. The analyses address evaluation design and the stability of model selection.
 
+**Published article:** Shi F, Li Q, Qi J, and Xu P. [Evaluation Design and Model Selection Stability in Medical Image Classification Benchmarks: A Multi-dataset Study](https://doi.org/10.1007/s10278-026-02518-6). *Journal of Imaging Informatics in Medicine* (2026).
+
 ## Start here
 
 - [Reproduction guide](docs/execution.md)
